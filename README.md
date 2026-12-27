@@ -1,10 +1,10 @@
-# SmartCatHealth Web Console Demo (`v2.4.8`)
+# SmartCatHealth Web Console Demo (`v2.4.9`)
 
 Interactive, standalone static preview of the **SmartCatHealth** ESP32-S3 smart cat litter box Web console.
 
 - **100% browser-side mock API**: No hardware required; click **模拟猫咪如厕** in the top bar to watch a live visit, LED ramp, dual-photo 4:3 SVG capture, fan boost, health score update, and CSV record update.
 - **Sanitized data**: Uses generic breeds (`布偶猫` / `金渐层`) and vector SVG dual-photo illustrations (zero real camera photos, LAN IPs, or push keys).
-- **UI highlights (`v2.4.8` · `de-ai-ui` refined)**:
+- **UI highlights (`v2.4.9` · `de-ai-ui` refined)**:
   - **Dynamic Cat Health Index cards**: One card per active cat synced live with `猫咪档案` (name, count, weight vs. baseline, pee/poop breakdown, alert scoring); disabled cats take zero space; click any card to jump to filtered records.
   - **Hover-expand / pin-lock left sidebar** with cute cat avatar & Apple SF Symbols iconography.
   - **Dual-axis telemetry trend chart** (`实时` / `5分钟` / `1小时` / `1天` / `1周`) with hover crosshair.
